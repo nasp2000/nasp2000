@@ -50,6 +50,7 @@ Industrial statistics as a free desktop app in Rust: editable worksheet, session
 | ⭐ [Node32-HUB](https://github.com/nasp2000/Node32-HUB) | Firmware framework for ESP32-S3/P4: RS232, Modbus, CAN, GRBL, web UI | C++ · ESP-IDF | Active |
 | [BeamBurin](https://github.com/nasp2000/BeamBurin) | Laser engraving/cutting job editor with SVG/DXF/HPGL import | Rust | In development |
 | [FreePlots](https://github.com/nasp2000/FreePlots) | Statistics and quality analysis: SPC, MSA, DOE, reliability | Rust · egui | Active |
+| [ColumGo](https://github.com/nasp2000/ColumGo) | Racing-pigeon management: loft, ancestry, breeding, races, A4 pedigrees | Go | New |
 | [Cam-M](https://nasp2000.github.io/Node32-HUB/packs/cam-m.html) | Camera firmware: MJPEG stream, AVI recording, motion detection | C++ · ESP32 | Released |
 | [Rambox32](https://nasp2000.github.io/Node32-HUB/packs/rambox32.html) | Pigeon-racing timing terminal: RS232, Unikon/Bricon, OLED, OTA | C++ · ESP32 | Released |
 | [Harmonica Box](https://nasp2000.github.io/Node32-HUB/packs/harmonica.html) | Internet-radio streaming firmware | C++ · ESP32 | Released |
