@@ -29,7 +29,9 @@ And if you like my songs, please contact me ;)
 ## Main projects
 
 ### [Node32-HUB](https://github.com/nasp2000/Node32-HUB)
-Modular firmware framework for ESP32-S3 and ESP32-P4. One codebase, many devices: compile-time packs enable RS232, LPT/DB25, Modbus RTU/TCP, CAN, GRBL, sensors, email, scheduler, camera, radio and audio, all served by a web UI over Wi-Fi or wired Ethernet. Disabled modules cost zero RAM, and the same tree produces the whole family below — Node32-OEE, Rambox32, Cam-M, GcodeSender and Harmonica-BOX.
+Modular firmware framework for ESP32-S3 and ESP32-P4. One codebase, many devices: compile-time packs enable RS232, LPT/DB25, Modbus RTU/TCP, CAN, GRBL, sensors, email, scheduler, camera, radio and audio, all served by a web UI over Wi-Fi or wired Ethernet. Disabled modules cost zero RAM, and the same tree produces the whole family — Cam-M, Rambox32, Harmonica Box, GcodeSender and Node32-OEE — each published as its own release in this same repository.
+
+**Firmware, one page per pack:** [nasp2000.github.io/Node32-HUB](https://nasp2000.github.io/Node32-HUB/)
 
 ### [BeamBurin](https://github.com/nasp2000/BeamBurin) — in development
 Vector drawing and job preparation for laser engraving and cutting, written in Rust. Draw shapes, paths, text and images; import SVG, DXF, HPGL, PDF and raster; assign operations per layer with speed, power, passes, kerf and tabs; preview and estimate the job; export it to the sender of your choice. Portable and offline, and it deliberately never controls a machine. Pre-1.0, no release yet.
@@ -46,11 +48,11 @@ Industrial statistics as a free desktop app in Rust: editable worksheet, session
 | ⭐ [Node32-HUB](https://github.com/nasp2000/Node32-HUB) | Firmware framework for ESP32-S3/P4: RS232, Modbus, CAN, GRBL, web UI | C++ · ESP-IDF | Active |
 | [BeamBurin](https://github.com/nasp2000/BeamBurin) | Laser engraving/cutting job editor with SVG/DXF/HPGL import | Rust | In development |
 | [FreePlots](https://github.com/nasp2000/FreePlots) | Statistics and quality analysis: SPC, MSA, DOE, reliability | Rust · egui | Active |
-| [Node32-OEE](https://github.com/nasp2000/Node32-OEE) | OEE and production counting: shifts, CSV reports, email alerts | C++ · ESP32 | — |
-| [Rambox32](https://github.com/nasp2000/Rambox32) | Pigeon-racing timing terminal: RS232, Unikon, OLED, OTA | C++ · ESP32 | — |
-| [GcodeSender](https://github.com/nasp2000/GcodeSender) | G-code sender over USB Host with SD/PSRAM streaming | C++ · ESP32 | — |
-| [Cam-M](https://github.com/nasp2000/Cam-M) | Camera firmware: MJPEG stream, AVI recording, motion detection | C++ · ESP32 | — |
-| [Harmonica-BOX](https://github.com/nasp2000/Harmonica-BOX) | Internet-radio streaming firmware | C++ · ESP32 | — |
+| [Cam-M](https://nasp2000.github.io/Node32-HUB/packs/cam-m.html) | Camera firmware: MJPEG stream, AVI recording, motion detection | C++ · ESP32 | Released |
+| [Rambox32](https://nasp2000.github.io/Node32-HUB/packs/rambox32.html) | Pigeon-racing timing terminal: RS232, Unikon/Bricon, OLED, OTA | C++ · ESP32 | Released |
+| [Harmonica Box](https://nasp2000.github.io/Node32-HUB/packs/harmonica.html) | Internet-radio streaming firmware | C++ · ESP32 | Released |
+| [GcodeSender](https://nasp2000.github.io/Node32-HUB/packs/gcodesender.html) | G-code sender over USB Host with SD/PSRAM streaming | C++ · ESP32 | Released |
+| [Node32-OEE](https://nasp2000.github.io/Node32-HUB/packs/node32-oee.html) | OEE and production counting: shifts, CSV reports, email alerts | C++ · ESP32 | Released |
 | [Edit.GC](https://github.com/nasp2000/Edit.GC) | Browser G-code editor with visual toolpath and point editor | JavaScript | — |
 | [webflasher_Node32-HUB](https://github.com/nasp2000/webflasher_Node32-HUB) | WebSerial flasher and Wi-Fi setup, no Python required | HTML · JS | — |
 | [LPT-UNO](https://github.com/nasp2000/LPT-UNO) | Parallel port (LPT/DB25) printer emulator on Arduino Uno | C++ · Arduino | — |
