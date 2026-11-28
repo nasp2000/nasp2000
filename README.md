@@ -31,7 +31,7 @@ And if you like my songs, please contact me ;)
 ### [Node32-HUB](https://github.com/nasp2000/Node32-HUB)
 Modular firmware framework for ESP32-S3 and ESP32-P4. One codebase, many devices: compile-time packs enable RS232, LPT/DB25, Modbus RTU/TCP, CAN, GRBL, sensors, email, scheduler, camera, radio and audio, all served by a web UI over Wi-Fi or wired Ethernet. Disabled modules cost zero RAM, and the same tree produces the whole family — Cam-M, Rambox32, Harmonica Box, GcodeSender and Node32-OEE — each published as its own release in this same repository.
 
-**Firmware:** [Node32-HUB](https://nasp2000.github.io/Node32-HUB/)
+**Visit the site:** [Node32-HUB](https://nasp2000.github.io/Node32-HUB/)
 
 ### [BeamBurin](https://github.com/nasp2000/BeamBurin) — in development
 Vector drawing and job preparation for laser engraving and cutting, written in Rust. Draw shapes, paths, text and images; import SVG, DXF, HPGL, PDF and raster; assign operations per layer with speed, power, passes, kerf and tabs; preview and estimate the job; export it to the sender of your choice. Portable and offline, and it deliberately never controls a machine. Pre-1.0, no release yet.
