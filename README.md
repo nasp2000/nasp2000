@@ -39,6 +39,8 @@ Vector drawing and job preparation for laser engraving and cutting, written in R
 ### [FreePlots](https://github.com/nasp2000/FreePlots)
 Industrial statistics as a free desktop app in Rust: editable worksheet, session report, descriptive statistics, capability, control charts, MSA, hypothesis tests, ANOVA, regression, DOE and reliability. Offline, MIT, one executable, no account and no telemetry — every report states its method, sample size and exclusions.
 
+**Visit the site:** [FreePlots](https://nasp2000.github.io/FreePlots/)
+
 ---
 
 ## Projects
